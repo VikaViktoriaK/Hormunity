@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hormunity</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <nav class="header__nav">
+          <a href="#" class="header__logo">
+            <img src="images/logo.svg" alt="Hormunity" />
+          </a>
+
+          <ul class="header__links">
+            <li class="header__links-item">
+              <a href="#" class="header__links-link">
+                Shop
+                <img
+                  src="images/icons/menu-arrow.svg"
+                  alt=""
+                  class="header__links-arrow"
+                />
+              </a>
+            </li>
+            <li class="header__links-item">
+              <a href="#" class="header__links-link">Blood tests</a>
+            </li>
+            <li class="header__links-item">
+              <a href="#" class="header__links-link">
+                Services
+                <img
+                  src="images/icons/menu-arrow.svg"
+                  alt=""
+                  class="header__links-arrow"
+                />
+              </a>
+            </li>
+            <li class="header__links-item">
+              <a href="#" class="header__links-link">
+                Learn
+                <img
+                  src="images/icons/menu-arrow.svg"
+                  alt=""
+                  class="header__links-arrow"
+                />
+              </a>
+            </li>
+            <li class="header__links-item">
+              <a href="#" class="header__links-link">
+                About
+                <img
+                  src="images/icons/menu-arrow.svg"
+                  alt=""
+                  class="header__links-arrow"
+                />
+              </a>
+            </li>
+          </ul>
+
+          <div class="header__actions">
+            <div class="header__icons">
+              <a href="#" class="header__icon" aria-label="Search">
+                <img src="images/icons/search.svg" alt="" />
+              </a>
+              <a
+                href="#"
+                class="header__icon header__icon--account"
+                aria-label="Account"
+              >
+                <img src="images/icons/person.svg" alt="" />
+              </a>
+              <a
+                href="#"
+                class="header__icon header__icon--cart-desktop"
+                aria-label="Cart"
+              >
+                <img src="images/icons/shop.svg" alt="" />
+                <span class="header__badge">2</span>
+              </a>
+              <a
+                href="#"
+                class="header__icon header__icon--cart-mobile"
+                aria-label="Cart"
+              >
+                <img src="images/icons/mob-shop.svg" alt="" />
+                <span class="header__badge">2</span>
+              </a>
+              <a
+                href="#"
+                class="header__icon header__icon--menu"
+                aria-label="Menu"
+              >
+                <img src="images/icons/hamburger-menu.svg" alt="" />
+              </a>
+            </div>
+            <a href="#" class="header__button">Start testing</a>
+          </div>
+        </nav>
+      </header>
+      <section class="hero">
+        <div class="hero__content">
+          <div class="feature-pill">
+            <div class="feature-pill__item">
+              <img
+                src="images/icons/care.svg"
+                alt=""
+                class="feature-pill__icon"
+              />
+              <span>Personal care</span>
+            </div>
+            <div class="feature-pill__item">
+              <img
+                src="images/icons/protocols.svg"
+                alt=""
+                class="feature-pill__icon"
+              />
+              <span>Protocols</span>
+            </div>
+            <div class="feature-pill__item">
+              <img
+                src="images/icons/diagnost.svg"
+                alt=""
+                class="feature-pill__icon"
+              />
+              <span>Diagnostics</span>
+            </div>
+          </div>
+
+          <h1 class="hero__title">
+            <span class="hero__title-main"
+              >A deeper look into your health —</span
+            >
+            <span class="hero__title-sub">testing &amp; clinical insight</span>
+          </h1>
+
+          <p class="hero__text">
+            Comprehensive diagnostics designed to reveal what standard
+            evaluations miss — interpreted by medical experts for meaningful,
+            actionable clarity.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#" class="hero-btn hero-btn--primary">
+              <span class="hero-btn__label">Start testing</span>
+              <span class="hero-btn__icon">
+                <img src="images/icons/menu-arrow.svg" alt="" />
+              </span>
+            </a>
+            <a href="#" class="hero-btn hero-btn--secondary">How it works</a>
+          </div>
+        </div>
+
+        <aside class="shipping">
+          <div class="shipping__top">
+            <span class="shipping__badge">
+              <span class="shipping__dot"></span>
+              New
+            </span>
+            <a href="#" class="shipping__link" aria-label="Learn more">
+              <img src="images/icons/vector.svg" alt="" />
+            </a>
+          </div>
+          <p class="shipping__text">
+            Free UPS Ground Shipping on domestic orders over $150.
+          </p>
+        </aside>
+      </section>
+    </div>
+    <div class="shipping--mobile">
+      <div class="shipping__top">
+        <span class="shipping__badge">
+          <span class="shipping__dot"></span>
+          New
+        </span>
+
+        <a href="#" class="shipping__link" aria-label="Learn more">
+          <img src="images/icons/vector.svg" alt="" />
+        </a>
+      </div>
+
+      <p class="shipping__text">
+        Free UPS Ground Shipping on domestic orders over $150.
+      </p>
+    </div>
+
+    <section class="products">
+      <div class="products__inner">
+        <div class="products__header">
+          <div class="products__header-content">
+            <span class="products__eyebrow">
+              <span class="products__eyebrow-dot"></span>
+              Best seller
+            </span>
+            <h2 class="products__title">
+              <span class="products__title-main">Highlighted</span>
+              <span class="products__title-sub">Products</span>
+            </h2>
+          </div>
+          <a href="#" class="products__button">Visit shop</a>
+        </div>
+
+        <div class="products__carousel">
+          <button
+            class="products__arrow--prev"
+            type="button"
+            aria-label="Previous slide"
+          >
+            <svg
+              width="10"
+              height="18"
+              viewBox="0 0 10 18"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M8.5 1.5L1.5 9L8.5 16.5"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+
+          <div class="products__viewport">
+            <div class="swiper products__swiper">
+              <div class="swiper-wrapper">
+                <article class="swiper-slide product-card">
+                  <button
+                    class="product-card__wishlist"
+                    type="button"
+                    aria-label="Add to wishlist"
+                  >
+                    <img src="images/icons/like.svg" alt="" />
+                  </button>
+                  <div class="product-card__image">
+                    <img
+                      src="images/products/p1.png"
+                      alt="Saccharomyces boulardi"
+                    />
+                  </div>
+                  <div class="product-card__info">
+                    <h3 class="product-card__name">Saccharomycin boulardi</h3>
+                    <p class="product-card__desc">Monoglyceride fish oil</p>
+
+                    <div class="product-card__bottom">
+                      <p class="product-card__price">
+                        <span class="product-card__price-current">$245.99</span>
+                      </p>
+
+                      <button class="product-card__add" type="button">
+                        Add
+                      </button>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="swiper-slide product-card">
+                  <span
+                    class="product-card__badge product-card__badge--popular"
+                  >
+                    <img
+                      src="images/icons/popular.svg"
+                      alt=""
+                      class="product-card__badge-icon"
+                    />
+                    Popular
+                  </span>
+                  <button
+                    class="product-card__wishlist product-card__wishlist--active"
+                    type="button"
+                    aria-label="Remove from wishlist"
+                  >
+                    <img src="images/icons/like-active.svg" alt="" />
+                  </button>
+                  <div class="product-card__image">
+                    <img src="images/products/p2.png" alt="Omega-3" />
+                  </div>
+                  <div class="product-card__info">
+                    <h3 class="product-card__name">Micellized</h3>
+                    <p class="product-card__desc">Vitamin A</p>
+
+                    <div class="product-card__bottom">
+                      <p class="product-card__price">
+                        <span class="product-card__price-current">$25.99</span>
+                      </p>
+
+                      <button class="product-card__add" type="button">
+                        Add
+                      </button>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="swiper-slide product-card">
+                  <span class="product-card__badge product-card__badge--sale"
+                    >50% off</span
+                  >
+                  <button
+                    class="product-card__wishlist"
+                    type="button"
+                    aria-label="Add to wishlist"
+                  >
+                    <img src="images/icons/like.svg" alt="" />
+                  </button>
+                  <div class="product-card__image">
+                    <img src="images/products/p3.png" alt="Probiotic" />
+                  </div>
+                  <div class="product-card__info">
+                    <h3 class="product-card__name">Saccharomycin boulardi</h3>
+                    <p class="product-card__desc">Monoglyceride fish oil</p>
+
+                    <div class="product-card__bottom">
+                      <p class="product-card__price">
+                        <span class="product-card__price-current">$25.99</span>
+                        <span class="product-card__price-old">$44.99</span>
+                      </p>
+
+                      <button class="product-card__add" type="button">
+                        Add
+                      </button>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="swiper-slide product-card">
+                  <button
+                    class="product-card__wishlist product-card__wishlist--active"
+                    type="button"
+                    aria-label="Remove from wishlist"
+                  >
+                    <img src="images/icons/like-active.svg" alt="" />
+                  </button>
+                  <div class="product-card__image">
+                    <img src="images/products/p4.png" alt="Liquid D3/K2" />
+                  </div>
+                  <div class="product-card__info">
+                    <h3 class="product-card__name">Detox boost</h3>
+                    <p class="product-card__desc">Glutathione production</p>
+
+                    <div class="product-card__bottom">
+                      <p class="product-card__price">
+                        <span class="product-card__price-current">$245.99</span>
+                      </p>
+
+                      <button class="product-card__add" type="button">
+                        Add
+                      </button>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="swiper-slide product-card">
+                  <span class="product-card__badge product-card__badge--sale"
+                    >50% off</span
+                  >
+                  <button
+                    class="product-card__wishlist"
+                    type="button"
+                    aria-label="Add to wishlist"
+                  >
+                    <img src="images/icons/like.svg" alt="" />
+                  </button>
+                  <div class="product-card__image">
+                    <img src="images/products/p5.png" alt="Omega-3" />
+                  </div>
+                  <div class="product-card__info">
+                    <h3 class="product-card__name">Saccharomyces boulardi</h3>
+                    <p class="product-card__desc">Monoglyceride fish oil</p>
+
+                    <div class="product-card__bottom">
+                      <p class="product-card__price">
+                        <span class="product-card__price-current">$245.99</span>
+                        <span class="product-card__price-old">$484.99</span>
+                      </p>
+
+                      <button class="product-card__add" type="button">
+                        Add
+                      </button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+            <div
+              class="products__fog products__fog--left"
+              aria-hidden="true"
+            ></div>
+            <div
+              class="products__fog products__fog--right"
+              aria-hidden="true"
+            ></div>
+          </div>
+
+          <button
+            class="products__arrow--next"
+            type="button"
+            aria-label="Next slide"
+          >
+            <svg
+              width="10"
+              height="18"
+              viewBox="0 0 10 18"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M1.5 1.5L8.5 9L1.5 16.5"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
